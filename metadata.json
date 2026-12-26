@@ -1,0 +1,6 @@
+{
+  "name": "EduPACE",
+  "description": "Institution-agnostic, multi-tenant school management and intelligent learning platform with five role-verified portals and four interchangeable themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
